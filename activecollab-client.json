@@ -2,8 +2,7 @@
   "client_id": "https://promicron-gmbh.github.io/local-ai-oauth/activecollab-client.json",
   "client_name": "Promicron Firmen-Chat",
   "redirect_uris": [
-    "http://127.0.0.1:3100/oauth/clients/mcp:activecollab/callback",
-    "https://192.168.50.177/oauth/clients/mcp:activecollab/callback"
+    "http://127.0.0.1:3100/oauth/clients/mcp:activecollab/callback"
   ],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
